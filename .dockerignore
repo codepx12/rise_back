@@ -1,0 +1,12 @@
+bin
+obj
+.git
+.gitignore
+.vs
+.vscode
+*.user
+*.userprefs
+*.suo
+.DS_Store
+.env
+*.log
