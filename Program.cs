@@ -9,8 +9,23 @@ using Rise.API.Utils;
 using Rise.API.Hubs;
 using DotNetEnv;
 
-// Charger les variables d'environnement depuis le fichier .env
-Env.Load();
+// Charger les variables d'environnement depuis le fichier .env (uniquement en développement)
+if (Environment.GetEnvironmentVariable("ASPNETCORE_ENVIRONMENT") == "Development")
+{
+    try
+    {
+        Env.Load();
+        Console.WriteLine("✅ Fichier .env chargé");
+    }
+    catch (Exception ex)
+    {
+        Console.WriteLine($"⚠️ Fichier .env non trouvé: {ex.Message}");
+    }
+}
+else
+{
+    Console.WriteLine("ℹ️ Production mode - utilisation des variables d'environnement système");
+}
 
 var builder = WebApplication.CreateBuilder(args);
 
