@@ -373,7 +373,7 @@ namespace Rise.API.Services
                 .Include(s => s.Answers)
                 .ThenInclude(a => a.Question)
                 .Include(s => s.Answers)
-                .ThenInclude(a => a.Option)
+                .ThenInclude(a => a.Option) // ✅ Charger l'Option
                 .Include(s => s.Answers)
                 .ThenInclude(a => a.TeamMembers)
                 .ThenInclude(tm => tm.User)
@@ -391,7 +391,7 @@ namespace Rise.API.Services
                 .Include(s => s.Answers)
                 .ThenInclude(a => a.Question)
                 .Include(s => s.Answers)
-                .ThenInclude(a => a.Option)
+                .ThenInclude(a => a.Option) // ✅ Charger l'Option
                 .Include(s => s.Answers)
                 .ThenInclude(a => a.TeamMembers)
                 .ThenInclude(tm => tm.User)
@@ -407,7 +407,7 @@ namespace Rise.API.Services
                 .Include(s => s.Answers)
                 .ThenInclude(a => a.Question)
                 .Include(s => s.Answers)
-                .ThenInclude(a => a.Option)
+                .ThenInclude(a => a.Option) // ✅ Charger l'Option
                 .Include(s => s.Answers)
                 .ThenInclude(a => a.TeamMembers)
                 .ThenInclude(tm => tm.User)
